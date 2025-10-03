@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Pribadi Mahasiswa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f2f2f2;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .profile-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .profile {
+            text-align: center;
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px #aaa;
+            width: 250px;
+        }
+        .profile img {
+            width: 120px;
+            border-radius: 5px; /* kotak dengan sedikit melengkung */
+            margin-bottom: 10px;
+        }
+        section {
+            margin: 30px auto;
+            width: 90%;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px #aaa;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background: #ffe600;
+        }
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 10px;
+            background: #fafafa;
+            text-align: center;
+            box-shadow: 0 0 3px #bbb;
+            width: 250px;
+        }
+        .card img {
+            width: 100px;
+            border-radius: 5px; /* kotak juga */
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian Header -->
+    <header>
+        <h1>Web Pribadi Mahasiswa</h1>
+        <div class="profile-container">
+            <div class="profile">
+                  <img src="foto azhar.jpg" >
+                <p><strong>Nama:</strong> Muhammad Azhar Wahyu Wicaksono</p>
+                <p><strong>NIM:</strong> 24040700016</p>
+                <p><strong>Prodi:</strong> Teknik Informatika</p>
+            </div>
+            <div class="profile">
+                <img src="foto dean.jpg" >
+                <p><strong>Nama:</strong> Dean Rafi Alghozali</p>
+                <p><strong>NIM:</strong> 24040700026</p>
+                <p><strong>Prodi:</strong> Teknik Informatika</p>
+            </div>
+            <div class="profile">
+                <img src="FOTO KAKA NDO.jpg" >
+                <p><strong>Nama:</strong> Ridho Akbar Pangestu</p>
+                <p><strong>NIM:</strong> 24040700005</p>
+                <p><strong>Prodi:</strong> Teknik Informatika</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bagian Jadwal Kuliah -->
+    <section>
+        <h2>Jadwal Kuliah Semester III (A1)</h2>
+        <table>
+            <tr>
+                <th>Mata Kuliah</th>
+                <th>Dosen</th>
+            </tr>
+            <tr>
+                <td>Desain dan Analisis Algoritma</td>
+                <td>RITA</td>
+            </tr>
+            <tr>
+                <td>Sistem Operasi</td>
+                <td>MIRZA</td>
+            </tr>
+            <tr>
+                <td>Basis Data</td>
+                <td>BAYA</td>
+            </tr>
+            <tr>
+                <td>Interaksi Manusia dan Komputer</td>
+                <td>MIRZA</td>
+            </tr>
+            <tr>
+                <td>Al Islam III</td>
+                <td>SUHUR</td>
+            </tr>
+            <tr>
+                <td>Pemrograman Berorientasi Objek</td>
+                <td>JUMAIL</td>
+            </tr>
+            <tr>
+                <td>Olahraga / Etika KA</td>
+                <td>IRFAN / JUMAIL</td>
+            </tr>
+            <tr>
+                <td>Tahsin (Wajib)</td>
+                <td>TUTOR AIK</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Bagian Data Pembuat Web -->
+    <section>
+        <h2>Data Pembuat Web</h2>
+        <div class="card-container">
+            <div class="card">
+              
+                <p><strong>Nama:</strong> Muhammad Azhar Wahyu Wicaksono</p>
+                <p><strong>TTL :</strong>Jakarta, 19 Juni 2006</p>
+                <p><strong>NIM:</strong> 24040700016</p>
+                <p><strong>Kampus:</strong> Universitas Muhammadiyah Jakarta</p>
+                <p><strong>Email:</strong> 24040700016@student.umj.ac.id </p>
+                 <p><strong>Instagram:</strong>@m.azharw._</p>
+            </div>
+            <div class="card">
+                
+                <p><strong>Nama:</strong> Dean Rafi Alghozali</p>
+                <p><strong>TTL :</strong>Jakarta, 31 Mei 2006</p>
+                <p><strong>NIM:</strong> 24040700026</p>
+                <p><strong>Kampus:</strong> Universitas Muhammadiyah Jakarta</p>
+                <p><strong>Email:</strong> 24040700026@student.umj.ac.id</p>
+                 <p><strong>Instagram:</strong> @deannrafii</p>
+            </div>
+            <div class="card">
+                
+                <p><strong>Nama:</strong> Ridho Akbar Pangestu</p>
+                <p><strong>TTL :</strong>Jakarta, 12 Februari 2006</p>
+                <p><strong>NIM:</strong> 24040700005</p>
+                <p><strong>Kampus:</strong> Universitas Muhammadiyah Jakarta</p>
+                <p><strong>Email:</strong> 24040700005@student.umj.ac.id</p>
+                 <p><strong>Instagram:</strong> @rdhakbr_</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
